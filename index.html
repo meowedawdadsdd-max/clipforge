@@ -1,119 +1,33 @@
 <!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ClipForge AI — Top 5 Moment Clipper</title>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ClipForge AI</title>
 <style>
-:root{--bg:#090b13;--panel:#111522;--panel2:#171d2d;--line:#252d42;--text:#f4f6ff;--muted:#98a2ba;--purple:#9b72ff;--cyan:#4de2d0;--danger:#ff6685}
-*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 15% 0%,#20183b 0,transparent 38%),var(--bg);color:var(--text);font:15px/1.5 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif}
-header{height:76px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 5vw;background:#090b13d9;position:sticky;top:0;z-index:3;backdrop-filter:blur(14px)}
-.brand{display:flex;align-items:center;gap:12px;font-weight:850;font-size:20px;letter-spacing:-.5px}.logo{width:36px;height:36px;border-radius:11px;background:linear-gradient(135deg,var(--purple),var(--cyan));display:grid;place-items:center;color:#080b13;font-size:19px}
-.pill{border:1px solid #34405b;color:#b9c5df;border-radius:99px;padding:7px 12px;font-size:12px}
-main{max-width:1180px;margin:0 auto;padding:38px 24px 70px}.hero{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:28px}.eyebrow{color:var(--cyan);font-size:11px;font-weight:800;letter-spacing:1.7px;text-transform:uppercase}.hero h1{font-size:clamp(30px,5vw,48px);line-height:1.06;letter-spacing:-1.8px;margin:9px 0}.hero p{color:var(--muted);max-width:620px;margin:0}.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:26px 0 18px}.tab{background:var(--panel);color:#b9c3d8;border:1px solid var(--line);padding:10px 15px;border-radius:12px;cursor:pointer;font-weight:700}.tab.active{background:#27203f;border-color:#7654d4;color:#fff}
-.layout{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(280px,.85fr);gap:18px}.card{background:linear-gradient(180deg,#141a29,#101522);border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:0 18px 50px #0002}.card h2{font-size:16px;margin:0 0 15px}.drop{border:1px dashed #536080;border-radius:15px;min-height:150px;display:grid;place-items:center;text-align:center;padding:22px;background:#0b1020;cursor:pointer}.drop strong{display:block;font-size:15px}.drop span{color:var(--muted);font-size:12px}.drop input{display:none}.video-wrap{background:#05070c;border-radius:13px;overflow:hidden;margin-top:14px;display:none;position:relative}.video-wrap video{display:block;width:100%;max-height:430px;background:#000}.meta{display:flex;justify-content:space-between;color:var(--muted);font-size:12px;margin-top:9px;gap:12px;flex-wrap:wrap}
-label{display:block;color:#c6cde0;font-size:12px;font-weight:700;margin:14px 0 7px}input[type=number],select{background:#0a0f1c;color:#fff;border:1px solid #303a53;border-radius:9px;padding:10px;width:100%;outline:none}input[type=range]{width:100%;accent-color:var(--purple)}.times{display:grid;grid-template-columns:1fr 1fr;gap:12px}.range-readout{display:flex;justify-content:space-between;color:var(--muted);font-size:12px;margin-top:4px}.btn{border:0;border-radius:11px;padding:11px 15px;font-weight:800;cursor:pointer;color:#080b13;background:linear-gradient(100deg,var(--purple),var(--cyan));}.btn:disabled{opacity:.45;cursor:not-allowed}.btn.secondary{background:#252d42;color:#e7ebf7;border:1px solid #3a4661}.btn.full{width:100%;margin-top:16px}.btnrow{display:flex;gap:9px;flex-wrap:wrap;margin-top:14px}.hint{font-size:12px;color:var(--muted);margin-top:12px}.status{margin-top:13px;color:var(--cyan);font-size:12px;min-height:18px}.suggestion{border:1px solid var(--line);background:#0c1220;border-radius:12px;padding:12px;margin-top:9px;display:flex;align-items:center;justify-content:space-between;gap:12px}.suggestion small{display:block;color:var(--muted);font-size:11px}.suggestion button{background:#27203f;color:#dcd1ff;border:1px solid #5e478d;border-radius:8px;padding:7px 10px;cursor:pointer;font-weight:700}.empty{color:var(--muted);font-size:13px;padding:13px 0}.tag{font-size:10px;color:#bba7ff;background:#30244d;border-radius:99px;padding:4px 8px}.foot{color:#7f8aa3;font-size:11px;text-align:center;margin-top:25px}
-@media(max-width:800px){.layout{grid-template-columns:1fr}.hero{display:block}.hero .pill{display:inline-block;margin-top:15px}header{padding:0 20px}main{padding:28px 15px 55px}}
-</style>
-</head>
-<body>
-<header><div class="brand"><div class="logo">▶</div>ClipForge <span style="color:var(--cyan)">AI</span></div><div class="pill">LOCAL • FREE • NO ACCOUNT</div></header>
-<main>
- <div class="hero"><div><div class="eyebrow">Your footage. Your best moments.</div><h1>Make every second<br>count.</h1><p>Find your top 5 moments, make longer ranking clips, and style them with bold on-screen titles — right in your browser.</p></div><div class="pill">Your video stays on your device</div></div>
- <div class="tabs"><button class="tab active" data-mode="manual">✂ Manual clipper</button><button class="tab" data-mode="auto">✦ Auto highlights</button><button class="tab" data-mode="gaming">🎮 Gaming mode</button></div>
- <div class="layout">
-  <section class="card">
-   <h2>01 / Add your video</h2>
-   <label class="drop" for="file"><div><div style="font-size:27px;margin-bottom:7px">⬆</div><strong>Drop a video here or browse files</strong><span>MP4, WebM and other browser-supported video formats</span></div><input id="file" type="file" accept="video/*"></label>
-   <div class="video-wrap" id="videoWrap"><video id="video" controls playsinline></video></div>
-   <div class="meta"><span id="filename">No video selected</span><span id="duration">—</span></div>
-   <h2 style="margin-top:24px">02 / Choose your clip</h2>
-   <div class="times"><div><label for="start">Start time (seconds)</label><input id="start" type="number" min="0" step=".1" value="0"></div><div><label for="end">End time (seconds)</label><input id="end" type="number" min="0" step=".1" value="15"></div></div>
-   <label>Clip range</label><input id="rangeStart" type="range" min="0" max="15" step=".1" value="0"><input id="rangeEnd" type="range" min="0" max="15" step=".1" value="15">
-   <div class="range-readout"><span id="rangeLabel">0.0s → 15.0s</span><span id="clipLength">15.0 seconds</span></div>
-   <h2 style="margin-top:24px">03 / Style your clip</h2>
-   <label for="overlayText">On-screen title / caption</label><input id="overlayText" type="text" maxlength="90" placeholder="e.g. TOP 5 INSANE GAMING MOMENTS" style="background:#0a0f1c;color:#fff;border:1px solid #303a53;border-radius:9px;padding:11px;width:100%">
-   <div class="times"><div><label for="fontFamily">Font style</label><select id="fontFamily"><option value="Arial">Bold modern</option><option value="Impact">Impact</option><option value="Georgia">Georgia</option><option value="Trebuchet MS">Trebuchet</option></select></div><div><label for="fontSize">Font size</label><select id="fontSize"><option value="30">Small</option><option value="42" selected>Medium</option><option value="56">Large</option><option value="68">Extra large</option></select></div></div>
-   <div class="times"><div><label for="fontColor">Text color</label><select id="fontColor"><option value="#ffffff">White</option><option value="#4de2d0">Cyan</option><option value="#ffe66d">Yellow</option><option value="#ff6685">Pink</option></select></div><div><label for="textPosition">Text position</label><select id="textPosition"><option value="top">Top</option><option value="center">Center</option><option value="bottom" selected>Bottom</option></select></div></div>
-   <div class="times"><div><label for="aspect">Output framing</label><select id="aspect"><option value="source">Keep original (source)</option><option value="vertical">Vertical 9:16 (Shorts / TikTok)</option><option value="square">Square 1:1</option></select></div><div><label for="quality">Export format</label><select id="quality"><option value="webm">WebM (browser supported)</option></select></div></div>
-   <div class="btnrow"><button class="btn secondary" id="previewBtn" disabled>▶ Preview selection</button><button class="btn" id="exportBtn" disabled>Export clip ↓</button></div>
-   <div class="status" id="status" role="status"></div>
-   <p class="hint">Export records the selected section as it plays, so exporting takes about as long as the clip. Keep this tab open until it finishes.</p>
-  </section>
-  <aside class="card">
-   <h2>04 / Top 5 moment finder</h2>
-   <div id="modeDescription" class="hint" style="margin:0 0 12px">Scan for five high-energy moments, then choose the best ones for your ranking video.</div>
-   <button class="btn full" id="scanBtn" disabled>✦ Scan for highlights</button>
-   <div id="suggestions"><div class="empty">Add a video to generate clip suggestions.</div></div>
-   <div class="hint" style="margin-top:18px">Top 5 mode ranks five candidate moments by audio energy. Suggested clips are about 30 seconds long when the source video allows it. Review each moment before exporting.</div>
-  </aside>
- </div>
- <div class="foot">ClipForge AI runs locally in your browser. Top 5 suggestions use audio-energy analysis, not visual scene understanding. Use videos you own or have permission to edit.</div>
-</main>
+:root{--bg:#0b0a12;--p:#171425;--line:#302b45;--txt:#f6f3ff;--muted:#aaa3bd;--violet:#9b78ff;--cyan:#59e1dc}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 20% 0%,#21183d,transparent 40%),var(--bg);color:var(--txt);font:15px/1.5 system-ui,Arial}
+header{padding:20px max(18px,calc((100% - 1100px)/2));border-bottom:1px solid var(--line);font-weight:900;font-size:21px}header span{color:var(--violet)}
+main{max-width:1100px;margin:auto;padding:38px 20px}.hero{text-align:center;margin-bottom:28px}.hero h1{font-size:clamp(34px,6vw,56px);line-height:1.05;margin:10px}.hero p,.muted{color:var(--muted)}.grad{background:linear-gradient(90deg,#c5aaff,#59e1dc);color:transparent;background-clip:text}
+.card{background:linear-gradient(145deg,#1a1729,#11101a);border:1px solid var(--line);border-radius:18px;padding:22px;margin-bottom:18px}.modes{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0}.mode{background:#171425;border:1px solid var(--line);border-radius:14px;color:var(--txt);padding:18px;text-align:left;cursor:pointer}.mode.active{border-color:var(--violet);background:#241c39}.mode strong{display:block;font-size:18px;margin:6px 0}.mode small{color:var(--muted)}button{background:linear-gradient(100deg,#9b78ff,#7355e8);border:0;color:white;border-radius:10px;padding:11px 15px;font-weight:800;cursor:pointer}button.secondary{background:#28243a;border:1px solid var(--line)}input,select{background:#0c0b14;border:1px solid var(--line);color:white;border-radius:9px;padding:11px;width:100%}.upload{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.upload input{max-width:360px}.work{display:none}.work.show{display:block}.grid{display:grid;grid-template-columns:1.5fr 1fr;gap:16px}video{width:100%;max-height:500px;background:#000;border-radius:12px}.controls{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}.controls label{font-size:12px;color:var(--muted)}.controls label input,.controls label select{display:block;margin-top:4px}.box{background:#100e19;border:1px solid var(--line);border-radius:12px;padding:14px;margin-bottom:12px}.row{display:flex;justify-content:space-between;gap:8px;padding:9px 0;border-top:1px solid var(--line);font-size:13px}.row button{padding:6px 9px;font-size:11px}.status{color:var(--cyan);font-size:12px;margin-top:8px}.preview{font-size:23px;font-weight:900;text-align:center;margin-top:12px;text-shadow:0 2px 4px black}.note{font-size:12px;color:var(--muted);margin-top:8px}
+@media(max-width:720px){.modes,.grid{grid-template-columns:1fr}.controls{grid-template-columns:1fr 1fr}}
+</style></head><body>
+<header>✦ CLIP<span>FORGE</span> AI</header><main>
+<div class="hero"><div style="color:var(--cyan);font-weight:800;letter-spacing:2px;font-size:11px">YOUR VIDEO. YOUR BEST MOMENTS.</div><h1>Make every video a <span class="grad">highlight.</span></h1><p>Choose normal clipping or AI-assisted Top 5 suggestions. Add captions and create vertical clips.</p></div>
+<section class="card"><b>Choose your workflow</b><div class="muted">Switch modes whenever you want.</div>
+<div class="modes"><button class="mode active" id="normal" onclick="setMode('normal')">✂️<strong>Normal Clips</strong><small>Choose any start and end time yourself.</small></button><button class="mode" id="top" onclick="setMode('top')">🏆<strong>AI Top 5 Moments</strong><small>Find five energetic moments and rank suggestions.</small></button></div>
+<b>Add a video</b><p class="muted">Choose a video file you own or have permission to edit.</p><div class="upload"><input id="file" type="file" accept="video/*"><span id="filename" class="muted">No video selected</span></div>
+<div class="note">YouTube/Twitch link importing needs a separate authorized backend, so this version uses video files.</div></section>
+<section class="card work" id="work"><div class="grid"><div><video id="video" controls playsinline></video><div class="controls">
+<label>Start (seconds)<input id="start" type="number" min="0" value="0" step=".5"></label><label>End (seconds)<input id="end" type="number" min="1" value="30" step=".5"></label>
+<label>Format<select id="ratio"><option value="9:16">Vertical 9:16</option><option value="16:9">Landscape 16:9</option><option value="1:1">Square 1:1</option></select></label><label>Font<select id="font"><option>Impact</option><option>Arial Black</option><option>Georgia</option><option>Trebuchet MS</option></select></label>
+<label>Caption<input id="caption" value="YOUR CAPTION HERE"></label><label>Text color<input id="color" type="color" value="#ffffff"></label></div><div class="preview" id="captionPreview">YOUR CAPTION HERE</div></div>
+<aside><div class="box"><b>✂️ Clip controls</b><p><button id="previewBtn">Preview selected moment</button></p><button class="secondary" id="exportBtn">Export clip (WebM)</button><div id="exportStatus" class="status"></div><div class="note">Keep this tab open while exporting. Browser support varies.</div></div>
+<div class="box"><b>🏆 Top 5 suggestions</b><p><button id="scanBtn">Analyze for Top 5</button></p><div id="scanStatus" class="status"></div><div id="moments"></div><div class="note">Audio activity is used as a rough signal, not true semantic AI. Review the suggestions.</div></div></aside></div></section></main>
 <script>
-const $=id=>document.getElementById(id);
-const fileInput=$('file'),video=$('video'),wrap=$('videoWrap');
-let fileUrl=null,mediaFile=null,duration=0,mode='manual',suggestions=[];
-document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>{
- document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('active',x===b));mode=b.dataset.mode;
- $('modeDescription').textContent=mode==='manual'?'Set the exact start and end points for your clip.':mode==='gaming'?'Look for energetic audio moments that may line up with gameplay highlights.':'Scan the audio for energetic sections and review the suggested moments.';
- $('scanBtn').textContent=mode==='gaming'?'🎮 Find gaming moments':'✦ Scan for highlights';
-}));
-function clamp(v,min,max){return Math.max(min,Math.min(max,v))}
-function setTimes(a,b){a=clamp(+a||0,0,duration);b=clamp(+b||0,0,duration);if(b<=a)b=Math.min(duration,a+.5);$('start').value=a.toFixed(1);$('end').value=b.toFixed(1);$('rangeStart').value=a;$('rangeEnd').value=b;updateRange()}
-function updateRange(){let a=+$('start').value||0,b=+$('end').value||0;$('rangeLabel').textContent=`${a.toFixed(1)}s → ${b.toFixed(1)}s`;$('clipLength').textContent=`${Math.max(0,b-a).toFixed(1)} seconds`}
-$('start').addEventListener('change',()=>setTimes($('start').value,$('end').value));$('end').addEventListener('change',()=>setTimes($('start').value,$('end').value));
-$('rangeStart').addEventListener('input',()=>setTimes($('rangeStart').value,$('end').value));$('rangeEnd').addEventListener('input',()=>setTimes($('start').value,$('rangeEnd').value));
-fileInput.addEventListener('change',()=>{
- const f=fileInput.files?.[0];if(!f)return;mediaFile=f;if(fileUrl)URL.revokeObjectURL(fileUrl);fileUrl=URL.createObjectURL(f);video.src=fileUrl;wrap.style.display='block';$('filename').textContent=f.name;$('status').textContent='Loading video…';
- video.onloadedmetadata=()=>{duration=video.duration;$('duration').textContent=`${duration.toFixed(1)} seconds`;$('rangeStart').max=duration;$('rangeEnd').max=duration;$('start').max=duration;$('end').max=duration;setTimes(0,Math.min(30,duration));$('scanBtn').disabled=false;$('previewBtn').disabled=false;$('exportBtn').disabled=false;$('status').textContent='Video ready. Choose a clip or scan for moments.';$('suggestions').innerHTML='<div class="empty">Ready to scan. Pick Auto highlights or Gaming mode.</div>'};
-});
-$('previewBtn').onclick=async()=>{const a=+$('start').value,b=+$('end').value;if(b<=a){$('status').textContent='End time must be after start time.';return}video.currentTime=a;video.play();$('status').textContent='Previewing selection…';const stop=()=>{if(video.currentTime>=b){video.pause();video.removeEventListener('timeupdate',stop);$('status').textContent='Preview finished.'}};video.addEventListener('timeupdate',stop)};
-$('scanBtn').onclick=async()=>{
- if(!mediaFile)return;$('scanBtn').disabled=true;$('status').textContent='Analyzing audio locally…';
- try{
-  const AC=window.AudioContext||window.webkitAudioContext;if(!AC)throw Error('Audio analysis is not supported in this browser.');
-  const ctx=new AC();const buf=await mediaFile.arrayBuffer();const audio=await ctx.decodeAudioData(buf);const data=audio.getChannelData(0);const sr=audio.sampleRate;
-  const win=Math.floor(sr*1.5),hop=Math.floor(sr*.75),scores=[];
-  for(let i=0;i+win<data.length;i+=hop){let sum=0;for(let j=i;j<i+win;j+=8)sum+=data[j]*data[j];scores.push({t:i/sr,e:Math.sqrt(sum/(win/8))})}
-  const sorted=scores.map(x=>x.e).sort((a,b)=>a-b),threshold=sorted[Math.floor(sorted.length*.72)]||0;
-  let peaks=scores.filter(x=>x.e>=threshold).sort((a,b)=>b.e-a.e),chosen=[];
-  for(const p of peaks){const clipLen=Math.min(30,duration),s=clamp(p.t-clipLen/2,0,Math.max(0,duration-clipLen)),e=Math.min(duration,s+clipLen);if(e-s<8)continue;if(chosen.every(c=>Math.abs(c.start-s)>clipLen*.65)){chosen.push({start:s,end:e,energy:p.e});if(chosen.length===5)break}}
-  chosen.sort((a,b)=>a.start-b.start);suggestions=chosen;renderSuggestions();
-  $('status').textContent=chosen.length?'Scan complete. Choose a suggestion to load it into the clipper.':'No clear peaks found. Try another video or set a range manually.';
-  await ctx.close();
- }catch(err){$('status').textContent='Could not analyze this file’s audio. You can still trim it manually.';console.warn(err)}
- $('scanBtn').disabled=false;
-};
-function renderSuggestions(){
- const root=$('suggestions');if(!suggestions.length){root.innerHTML='<div class="empty">No suggestions yet. Try scanning a video with audio.</div>';return}
- root.innerHTML='';suggestions.forEach((s,i)=>{const d=document.createElement('div');d.className='suggestion';const info=document.createElement('div');info.innerHTML=`<strong>🏆 Rank #${i+1} ${i===0?'· Highest energy':''}</strong><small>${s.start.toFixed(1)}s – ${s.end.toFixed(1)}s · ${(s.end-s.start).toFixed(0)} sec · energy score ${s.energy.toFixed(3)}</small>`;const btn=document.createElement('button');btn.textContent='Use clip';btn.onclick=()=>{setTimes(s.start,s.end);video.currentTime=s.start;$('status').textContent='Suggestion loaded. Preview or export your clip.'};d.append(info,btn);root.append(d)})
-}
-$('exportBtn').onclick=async()=>{
- const a=+$('start').value,b=+$('end').value;if(!mediaFile||b<=a){$('status').textContent='Choose a valid clip range first.';return}
- if(!window.MediaRecorder){$('status').textContent='Video export is not supported in this browser. Try a recent version of Chrome or Edge.';return}
- const btn=$('exportBtn');btn.disabled=true;$('previewBtn').disabled=true;$('scanBtn').disabled=true;
- try{
-  const aspect=$('aspect').value;let w=video.videoWidth,h=video.videoHeight;if(!w||!h)throw Error('Video is not ready yet.');
-  let cw=w,ch=h;if(aspect==='vertical'){const target=9/16;if(w/h>target)cw=Math.round(h*target);else ch=Math.round(w/target)}else if(aspect==='square'){cw=ch=Math.min(w,h)}
-  const canvas=document.createElement('canvas');canvas.width=aspect==='vertical'?720:aspect==='square'?720:Math.min(w,1920);canvas.height=aspect==='vertical'?1280:aspect==='square'?720:Math.round(canvas.width*h/w);
-  const c=canvas.getContext('2d');const stream=canvas.captureStream(30);
-  const srcStream=video.captureStream?video.captureStream():video.mozCaptureStream?.();if(srcStream)srcStream.getAudioTracks().forEach(t=>stream.addTrack(t));
-  const mime=['video/webm;codecs=vp9,opus','video/webm;codecs=vp8,opus','video/webm'].find(t=>MediaRecorder.isTypeSupported(t));if(!mime)throw Error('This browser does not support WebM recording.');
-  const recorder=new MediaRecorder(stream,{mimeType:mime,videoBitsPerSecond:5000000}),chunks=[];
-  recorder.ondataavailable=e=>{if(e.data.size)chunks.push(e.data)};
-  const done=new Promise((resolve,reject)=>{recorder.onstop=resolve;recorder.onerror=()=>reject(Error('Recording failed.'))});
-  const draw=()=>{if(video.paused||video.ended)return;let sx=(w-cw)/2,sy=(h-ch)/2;c.fillStyle='#000';c.fillRect(0,0,canvas.width,canvas.height);c.drawImage(video,sx,sy,cw,ch,0,0,canvas.width,canvas.height);
-   const overlay=$('overlayText').value.trim();if(overlay){const size=+$('fontSize').value,scale=canvas.width/720;c.save();c.font=`900 ${Math.round(size*scale)}px "${$('fontFamily').value}", sans-serif`;c.textAlign='center';c.textBaseline='middle';const maxW=canvas.width*.88;let words=overlay.split(/\s+/),lines=[],line='';for(const word of words){const test=line?line+' '+word:word;if(c.measureText(test).width>maxW&&line){lines.push(line);line=word}else line=test}if(line)lines.push(line);const lineH=Math.round(size*scale*1.12),blockH=lines.length*lineH;let y=$('textPosition').value==='top'?blockH/2+canvas.height*.055:$('textPosition').value==='center'?canvas.height/2:canvas.height-blockH/2-canvas.height*.06;c.fillStyle='rgba(0,0,0,.48)';c.fillRect(canvas.width*.04,y-blockH/2-lineH*.18,canvas.width*.92,blockH+lineH*.36);c.lineWidth=Math.max(2,scale*4);c.strokeStyle='#101018';c.fillStyle=$('fontColor').value;lines.forEach((line,i)=>{const yy=y+(i-(lines.length-1)/2)*lineH;c.strokeText(line,canvas.width/2,yy,maxW);c.fillText(line,canvas.width/2,yy,maxW)});c.restore()}requestAnimationFrame(draw)};
-  video.pause();video.currentTime=a;await new Promise((res,rej)=>{video.onseeked=()=>{video.onseeked=null;res()};video.onerror=()=>rej(Error('Could not seek video.'))});
-  recorder.start(250);video.play();draw();$('status').textContent='Exporting… keep this tab open.';
-  await new Promise(resolve=>{const check=()=>{if(video.currentTime>=b||video.ended){video.pause();resolve()}else setTimeout(check,100)};video.addEventListener('timeupdate',()=>{if(video.currentTime>=b)resolve()},{once:true});check()});
-  recorder.stop();await done;stream.getTracks().forEach(t=>t.stop());
-  const blob=new Blob(chunks,{type:'video/webm'}),url=URL.createObjectURL(blob),link=document.createElement('a');link.href=url;link.download=`clipforge-${Math.floor(a)}-${Math.ceil(b)}.webm`;link.click();setTimeout(()=>URL.revokeObjectURL(url),60000);
-  $('status').textContent='Your clip is ready — download started!';
- }catch(err){$('status').textContent=err.message||'Export failed. Try Chrome or Edge and another video format.';console.error(err)}
- btn.disabled=false;$('previewBtn').disabled=false;$('scanBtn').disabled=false;
-};
-</script>
-</body>
-</html>
+const $=x=>document.getElementById(x);let url=null;
+function setMode(m){$('normal').classList.toggle('active',m==='normal');$('top').classList.toggle('active',m==='top')}
+$('file').onchange=e=>{let f=e.target.files[0];if(!f)return;if(url)URL.revokeObjectURL(url);url=URL.createObjectURL(f);$('video').src=url;$('work').classList.add('show');$('filename').textContent=f.name;$('video').onloadedmetadata=()=>{$('end').value=Math.min(30,$('video').duration).toFixed(1)}};
+$('caption').oninput=()=>{$('captionPreview').textContent=$('caption').value};$('font').onchange=()=>{$('captionPreview').style.fontFamily=$('font').value};$('color').oninput=()=>{$('captionPreview').style.color=$('color').value};
+$('previewBtn').onclick=()=>{let v=$('video');v.currentTime=+ $('start').value||0;v.play()};
+$('scanBtn').onclick=async()=>{let f=$('file').files[0];if(!f){$('scanStatus').textContent='Choose a video first.';return}$('scanStatus').textContent='Analyzing audio…';try{let c=new(window.AudioContext||window.webkitAudioContext)(),b=await c.decodeAudioData(await f.arrayBuffer()),d=b.getChannelData(0),sr=b.sampleRate,scores=[],win=sr*2,step=sr;for(let i=0;i+win<d.length;i+=step){let sum=0;for(let j=i;j<i+win;j+=8)sum+=d[j]*d[j];scores.push({t:i/sr,s:sum/(win/8)})}scores.sort((a,b)=>b.s-a.s);let chosen=[];for(let x of scores){if(chosen.every(y=>Math.abs(y.t-x.t)>12)){chosen.push(x);if(chosen.length===5)break}}$('moments').innerHTML='';chosen.forEach((x,i)=>{let s=Math.max(0,x.t-8),en=Math.min(b.duration,x.t+22),r=document.createElement('div');r.className='row';r.innerHTML='<span><b>#'+(i+1)+'</b> · '+fmt(s)+'–'+fmt(en)+'</span>';let btn=document.createElement('button');btn.textContent='Use';btn.onclick=()=>{$('start').value=s.toFixed(1);$('end').value=en.toFixed(1);$('video').currentTime=s};r.append(btn);$('moments').append(r)});$('scanStatus').textContent='5 energetic moments suggested.';await c.close()}catch(e){$('scanStatus').textContent='Could not analyze this file. Try another format.'}};
+function fmt(t){return Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0')}
+$('exportBtn').onclick=()=>{let v=$('video'),s=Math.max(0,+$('start').value||0),end=Math.min(v.duration,+$('end').value||v.duration);if(!v.src||end<=s){$('exportStatus').textContent='Choose a video and valid clip range.';return}if(!window.MediaRecorder){$('exportStatus').textContent='Recording export is not supported in this browser.';return}let w=720,h=1280;if($('ratio').value==='16:9'){w=1280;h=720}else if($('ratio').value==='1:1'){w=900;h=900}let can=document.createElement('canvas');can.width=w;can.height=h;let c=can.getContext('2d'),stream=can.captureStream(30),rec=new MediaRecorder(stream),chunks=[];rec.ondataavailable=e=>{if(e.data.size)chunks.push(e.data)};rec.onstop=()=>{let a=document.createElement('a');a.href=URL.createObjectURL(new Blob(chunks,{type:'video/webm'}));a.download='clipforge-clip.webm';a.click();$('exportStatus').textContent='Export ready.'};let frame=()=>{c.fillStyle='black';c.fillRect(0,0,w,h);let scale=Math.max(w/v.videoWidth,h/v.videoHeight),dw=v.videoWidth*scale,dh=v.videoHeight*scale;c.drawImage(v,(w-dw)/2,(h-dh)/2,dw,dh);c.textAlign='center';c.font='bold '+Math.round(w*.06)+'px '+$('font').value;c.lineWidth=6;c.strokeStyle='black';c.fillStyle=$('color').value;c.strokeText($('caption').value,w/2,h*.82,w*.9);c.fillText($('caption').value,w/2,h*.82,w*.9);if(v.currentTime>=end){v.pause();rec.stop();return}requestAnimationFrame(frame)};v.currentTime=s;v.onseeked=()=>{rec.start();$('exportStatus').textContent='Recording… keep this tab open.';v.play();frame()}};
+</script></body></html>
